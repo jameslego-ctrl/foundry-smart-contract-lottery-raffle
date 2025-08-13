@@ -141,6 +141,7 @@ Includes:
 - RPC URLs for Sepolia (Alchemy/Infura/etc.).
 - LINK tokens & VRF subscription for testnet.
 - git clone this repo and you will be ready to work with it
+- [To know more about the tools and the specific versions to work with please refer to the] (#Makefile)
 
 ---
 
